@@ -1,0 +1,54 @@
+Employee Attrition Prediction Using Machine Learning
+
+
+1. Problem Statement
+
+Employee attrition is an important problem for organisations. When employees leave, companies may face recruitment costs, training expenses and productivity loss. This project aims to predict employee attrition using machine learning techniques.
+
+
+2. Dataset
+
+The IBM HR Employee Attrition dataset was used. The target variable is Attrition, which contains Yes and No values. The dataset includes employee details such as age, department, monthly income and years of experience.
+
+
+3. Methodology
+
+-> The dataset was divided into 80% training data and 20% testing data. Data preprocessing was performed using numerical imputation, categorical imputation, scaling and one-hot encoding.
+
+-> Three classification algorithms were compared: Logistic Regression, Random Forest and XGBoost. Class imbalance was handled using class weights and scale_pos_weight. The best two models were tuned using RandomizedSearchCV with ROC-AUC scoring.
+
+-> A prediction threshold was selected to target at least 75% recall on the validation data.
+
+
+4. Results
+
+Best model: [Enter actual model name]
+
+Validation ROC-AUC: [Enter actual score]
+
+Validation F1-score: [Enter actual score]
+
+Selected threshold: [Enter actual threshold]
+
+Final test ROC-AUC: [Enter actual score]
+
+Final test F1-score: [Enter actual score]
+
+The confusion matrix was used to understand correct and incorrect predictions.
+
+
+5. Limitations
+
+The model depends on the available employee dataset. Historical patterns may not represent future employee behaviour. The prediction results do not explain every personal or organisational reason for leaving.
+
+
+6. Recommendations
+
+-> HR teams can use the predictions to identify employees who may need additional support. Employee engagement, career development, compensation reviews and workplace satisfaction can be considered when planning retention strategies.
+
+-> The model should be used as a decision-support tool rather than as the only basis for HR decisions.
+
+
+Conclusion
+
+This project demonstrates how machine learning can support employee attrition analysis. Model comparison, hyperparameter tuning and final evaluation were used to select and assess a classification model.
